@@ -55,8 +55,8 @@ make_gtkrc() {
   if [[ "$scheme" == '-Nord' ]]; then
     case "$theme" in
       '')
-        theme_color_dark='#5e81ac'
-        theme_color_light='#89a3c2'
+        theme_color_dark='#3f6fb5'
+        theme_color_light='#6cb4ee'
         ;;
       -Purple)
         theme_color_dark='#b57daa'

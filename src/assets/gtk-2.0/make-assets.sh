@@ -37,7 +37,7 @@ for theme in '' '-Purple' '-Pink' '-Red' '-Orange' '-Yellow' '-Green' '-Teal' '-
           background_color='#f8fafc'
           case "$theme" in
             '')
-              theme_color='#5e81ac'
+              theme_color='#3f6fb5'
               ;;
             -Purple)
               theme_color='#b57daa'
@@ -232,7 +232,7 @@ for theme in '' '-Purple' '-Pink' '-Red' '-Orange' '-Yellow' '-Green' '-Teal' '-
           background_color='#242932'
           case "$theme" in
             '')
-              theme_color='#89a3c2'
+              theme_color='#6cb4ee'
               ;;
             -Purple)
               theme_color='#c89dbf'
